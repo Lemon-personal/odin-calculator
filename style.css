@@ -1,0 +1,62 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: lightslategray;
+    width: 420px;
+    height: 500px;
+
+    border:solid;
+    border-radius: 5px;
+
+    padding: 8px;
+}
+
+.text-box{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 200px;
+    width: 400px;
+    background-color: lightgray;
+
+    font-size: 50px;
+    font-family: "Roboto", sans-serif;
+}
+
+
+.button-container{
+    display: flex;
+    background-color: lightslategray;
+    padding: 16px;
+}
+#numbers{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.number{
+   height: 100px;
+   width: 100px;
+
+   font-size: x-large;
+}
+
+#operators{
+    display: flex;
+    flex-direction: column;
+}   
+
+.operator{
+    width: 75px;
+    height: 80px;
+
+    font-size: x-large;
+}
