@@ -42,7 +42,7 @@ body{
     flex-wrap: wrap;
 }
 
-.number{
+.number, .clear{
    height: 100px;
    width: 100px;
 
